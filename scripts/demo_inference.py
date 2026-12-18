@@ -423,7 +423,7 @@ def visualize_raw_custom_data_inference_output(args, views, pred_output, img_nor
 
 def test_anymap_only_on_custom_multi_view_video_images(args, high_level_config, resolution, video_images_folder_path, use_scene_flow_type, ref_img_binary_mask_path):
     if args.viz:
-        args.url = f"rerun+http://127.0.0.1:{args.port}/proxy"
+        args.url = f"rerun+http://127.0.0.1:{args.port}/relay"
         rr.script_setup(args, f"Custom_Sample_Inference_AnyMapMultiView")
         rr.set_time("stable_time", duration=0)
         rr.log("pred", rr.ViewCoordinates.RDF, static=True)
